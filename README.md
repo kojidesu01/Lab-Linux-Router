@@ -617,7 +617,7 @@ Network namespaces created by this lab are temporary and normally do not persist
 
 ---
 
-## 12. Skills Developed
+## 11. Skills Developed
 
 ### Networking
 
@@ -658,7 +658,7 @@ Network namespaces created by this lab are temporary and normally do not persist
 
 ---
 
-## 13. References
+## 12. References
 
 - Linux Network Namespaces: https://man7.org/linux/man-pages/man7/network_namespaces.7.html
 - Linux IP Route: https://man7.org/linux/man-pages/man8/ip-route.8.html
